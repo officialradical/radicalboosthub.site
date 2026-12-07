@@ -81,7 +81,7 @@ export async function placePaidOrder(
 
 // Deposit statuses an admin may approve: "paid" (confirmed by Moolre's status API) and "unverified"
 // (older manual requests from before Moolre verification — the admin must check Moolre first).
-export const APPROVABLE_DEPOSIT = ["paid", "unverified"];
+export const APPROVABLE_DEPOSIT = ["paid", "unverified", "initiated"];
 export const REJECTABLE_DEPOSIT = ["paid", "unverified", "initiated"];
 
 // Approves a deposit and credits the wallet with the amount Moolre confirmed. The status claim +
